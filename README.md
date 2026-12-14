@@ -1,3 +1,9 @@
+
+
+
+<img width="1712" height="835" alt="image" src="https://github.com/user-attachments/assets/e5f06d4a-423b-4a70-ad58-8f907cfdb926" />
+
+
 # Analise-comercial
 Estou desenvolvendo meu portfólio como analista de dados e montei uma análise comercial de vendas de chocolate (3.282 registros, 6 países, jan/2022 a ago/2024). Compartilho o processo e o aprendizado.
 
